@@ -1,0 +1,10 @@
+Bug identified in main.py:
+- Missing import of calculate_total from food_order.py
+- No input validation → program crashes or accepts invalid orders (negative/zero values, non-numeric input)
+
+Fixes applied:
+- Added proper validation in food_order.py (raises ValueError for invalid cases)
+- Fixed import and function call in main.py
+- Completed comprehensive pytest tests
+
+All tests now pass.
